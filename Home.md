@@ -1,4 +1,4 @@
-# **ESP32 BLE Sensor**
+# **Android APP y Bluetooth BLE**
 
 Integrantes
 
